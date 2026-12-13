@@ -1,0 +1,10 @@
+{
+  "name": "Georgia Quest 2026",
+  "short_name": "Georgia Quest",
+  "description": "Patrick, Eye and Champ's Georgia winter travel companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9f5ff",
+  "theme_color": "#10264a"
+}
